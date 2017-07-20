@@ -8,13 +8,13 @@ https://h1infoblox.devops.int.ovp.bskyb.com/wapidoc/index.html
 
 
 
-Building the cli binary
+##Building the cli binary
 ```
 make all
 
 ```
 
-Run Unit tests
+##Run Unit tests
 ```
 make test
 
@@ -74,7 +74,7 @@ $ ./skyinfoblox-cli
 
 ```
 
-Development
+##Development
 
 during your development, you can run the cli with following command.
 ```
