@@ -7,18 +7,6 @@ Wapi library documentation can be accessed here:
 https://h1infoblox.devops.int.ovp.bskyb.com/wapidoc/index.html
 
 
-## Building the cli binary
-```
-make all
-
-```
-
-##  Run Unit tests
-```
-make test
-
-```
-
 ## Environment variables
 These environment variables need to be configured in order to test and use the Infoblox binding API:
 
@@ -32,7 +20,20 @@ These environment variables need to be configured in order to test and use the I
 | INFOBLOX_WAPI_VERSION         | Infoblox WAPI Version supported (defaults to "v2.3.1")                      |
 
 
-This will give you skyinfoblox-cli file which you can use to interact with InfoBlox API.
+## Building the cli binary
+```
+make all
+
+```
+
+##  Run Unit tests
+```
+make test
+
+```
+
+## Using the Command Line Interface
+The cli _skyinfoblox-cli_ can be used to interact with InfoBlox API.
 
 ```
 $ ./skyinfoblox-cli
