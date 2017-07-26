@@ -7,7 +7,6 @@ Wapi library documentation can be accessed here:
 https://h1infoblox.devops.int.ovp.bskyb.com/wapidoc/index.html
 
 
-
 ## Building the cli binary
 ```
 make all
@@ -19,6 +18,18 @@ make all
 make test
 
 ```
+
+## Environment variables
+These environment variables need to be configured in order to test and use the Infoblox binding API:
+
+| Environment Variable | Description        |
+| INFOBLOX_SERVER | Infoblox appliance server to connect to, including the proper http protocol |
+| INFOBLOX_USERNAME | The user used to authenticate |
+| INFOBLOX_PASSWORD | The user passoword |
+| INFOBLOX_ALLOW_UNVERIFIED_SSL | In case of SSL encryption, if certificate should not be verified (defaults to "true")|
+| INFOBLOX_CLIENT_DEBUG | Enable/disable debugging logs (defaults to "false")|
+| INFOBLOX_WAPI_VERSION | Infoblox WAPI Version supported (defaults to "v2.3.1") |
+
 
 This will give you skyinfoblox-cli file which you can use to interact with InfoBlox API.
 
