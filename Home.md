@@ -17,7 +17,7 @@ These environment variables need to be configured in order to test and use the I
 | INFOBLOX_PASSWORD             | The user passoword                                                          |
 | INFOBLOX_ALLOW_UNVERIFIED_SSL | If server certificate should not be verified (defaults to "true")           |
 | INFOBLOX_CLIENT_DEBUG         | Enable/disable debugging logs (defaults to "false")                         |
-| INFOBLOX_WAPI_VERSION         | Infoblox WAPI Version supported (defaults to "v2.3.1")                      |
+
 
 
 ## Building the cli binary
