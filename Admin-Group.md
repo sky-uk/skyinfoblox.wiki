@@ -42,20 +42,45 @@ import (
 ### Create an Admin Group
 
 ```
+    newAdminGroup := admingroup.IBXAdminGroup{
+        ...
+    }
 
+    api := admingroup.NewCreate( newAdminGroup )
+    err := client.Do(api)
+    if err != nil {
+        log.Fatal(err)
+    }
+
+    adminGroupReference := api.ResponseObject().(*string)
 ```
 
 ### Update an Admin Group
 
 ```
+    returnFields := []string{"name", "comment".......}
+    updateAdminGroup := admingroup.IBXAdminGroup{
+        ...
+    }
 
+    api := admingroup.NewUpdate( updateAdminGroup, returnFields)
+    err := client.Do(api)
+    if err != nil {
+        log.Fatal(err)
+    }
+
+    updatedAdminGroup := api.ResponseObject().(*admingroup.IBXAdminGroup)
 ```
 
 
 ### Delete an Admin Group
 
 ```
-
+    api := admingroup.NewDelete( reference )
+    err := client.Do(api)
+    if err != nil {
+        log.Fatal(err)
+    }
 ```
 
 
