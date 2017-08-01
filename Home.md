@@ -53,7 +53,7 @@ import(
 )
 ```
 
-#### Get a client object
+#### Create a client object
 ```
 client := skyinfoblox.NewInfobloxClient(
         infobloxServer, // e.g. https://example-infoblox.example.com
@@ -63,7 +63,7 @@ client := skyinfoblox.NewInfobloxClient(
         debug, // enable debugging (boolean)
     )
 
-    // for a simple http client...
+    // create a new client
     client := skyinfoblox.NewInfobloxClient(infobloxServer, infobloxUsername, infobloxPassword, true, true)
 ```
 
