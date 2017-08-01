@@ -6,6 +6,16 @@ Wapi library documentation can be accessed here:
 
 https://h1infoblox.devops.int.ovp.bskyb.com/wapidoc/index.html
 
+## Using the CLI
+
+## Infoblox Objects
+The following Infoblox Objects may be managed through these bindings:
+
+* [Admin Group](https://github.com/sky-uk/skyinfoblox/wiki/Admin-Group)
+* [DHCP Range](https://github.com/sky-uk/skyinfoblox/wiki/DHCP-Range)
+* [Network](https://github.com/sky-uk/skyinfoblox/wiki/Network)
+* [Records](https://github.com/sky-uk/skyinfoblox/wiki/Records)
+* [Zone Auth](https://github.com/sky-uk/skyinfoblox/wiki/Zone-Auth)
 
 ## Environment variables
 These environment variables need to be configured in order to test and use the Infoblox binding API:
@@ -66,24 +76,6 @@ $ ./skyinfoblox-cli
 
 ```
 ./skyinfoblox-cli -server=https://serverhostnameOrIP  -username=admin -password=password records-list -a
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Name                                  | IPv4        | Ref                                                                                                                                                   |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| yorg.test.np.ovp.sky.com              | 10.10.10.10 | record:a/ZG5zLmJpbmRfYSQuX2RlZmF1bHQuY29tLnNreS5vdnAubnAsdGVzdC55b3JnLDEwLjEwLjEwLjEw:yorg.test.np.ovp.sky.com/default                                |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| h1ins01.devops.int.ovp.bskyb.com      | 10.77.58.10 | record:a/ZG5zLmJpbmRfYSQuX2RlZmF1bHQuY29tLmJza3liLm92cCxpbnQuZGV2b3BzLmgxaW5zMDEsMTAuNzcuNTguMTA:h1ins01.devops.int.ovp.bskyb.com/default             |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| s1ins01.devops.int.ovp.bskyb.com      | 10.93.58.10 | record:a/ZG5zLmJpbmRfYSQuX2RlZmF1bHQuY29tLmJza3liLm92cCxpbnQuZGV2b3BzLnMxaW5zMDEsMTAuOTMuNTguMTA:s1ins01.devops.int.ovp.bskyb.com/default             |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| h1ifbr02-v01.devops.int.ovp.bskyb.com | 10.77.58.20 | record:a/ZG5zLmJpbmRfYSQuX2RlZmF1bHQuY29tLmJza3liLm92cCxpbnQuZGV2b3BzLmgxaWZicjAyLXYwMSwxMC43Ny41OC4yMA:h1ifbr02-v01.devops.int.ovp.bskyb.com/default |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| craigtest.test-ovp.bskyb.com          | 10.10.10.1  | record:a/ZG5zLmJpbmRfYSQuX2RlZmF1bHQuY29tLmJza3liLnRlc3Qtb3ZwLGNyYWlndGVzdCwxMC4xMC4xMC4x:craigtest.test-ovp.bskyb.com/default                        |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| craig2test.test-ovp.bskyb.com         | 10.10.10.2  | record:a/ZG5zLmJpbmRfYSQuX2RlZmF1bHQuY29tLmJza3liLnRlc3Qtb3ZwLGNyYWlnMnRlc3QsMTAuMTAuMTAuMg:craig2test.test-ovp.bskyb.com/default                     |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| craig3test.test-ovp.bskyb.com         | 10.10.1.80  | record:a/ZG5zLmJpbmRfYSQuX2RlZmF1bHQuY29tLmJza3liLnRlc3Qtb3ZwLGNyYWlnM3Rlc3QsMTAuMTAuMS44MA:craig3test.test-ovp.bskyb.com/default                     |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-
 
 ```
 
