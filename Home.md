@@ -44,6 +44,29 @@ $ ./skyinfoblox-cli sub-command -h
 The CLI has sub-commands for each Infoblox object type. Please see the links under `Infoblox Objects` for specific examples.
 
 
+### Using the library
+
+#### Import
+```
+import(
+    "github.com/sky-uk/skyinfoblox"
+)
+```
+
+Get a client object
+```
+client := skyinfoblox.NewInfobloxClient(
+        infobloxServer, // e.g. https://example-infoblox.example.com
+        infobloxUsername,
+        infobloxPassword,
+        allowUnverifiedSSL, // ignore certificate errors (boolean)
+        debug, // enable debugging (boolean)
+    )
+
+    // for a simple http client...
+    client := skyinfoblox.NewInfobloxClient(infobloxServer, infobloxUsername, infobloxPassword, true, true)
+```
+
 
 ## Infoblox Objects
 The following Infoblox Objects may be managed through these bindings:
