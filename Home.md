@@ -53,7 +53,7 @@ import(
 )
 ```
 
-Get a client object
+#### Get a client object
 ```
 client := skyinfoblox.NewInfobloxClient(
         infobloxServer, // e.g. https://example-infoblox.example.com
@@ -66,6 +66,26 @@ client := skyinfoblox.NewInfobloxClient(
     // for a simple http client...
     client := skyinfoblox.NewInfobloxClient(infobloxServer, infobloxUsername, infobloxPassword, true, true)
 ```
+
+#### Perform a request
+This is an example of how to perform a request. More detailed examples may be found under Infoblox Objects below.
+
+E.g. admingroup
+```
+// Prepare a request...
+
+    // returnFields is specific to each object type and determines which attributes are returned from the Infoblox API.
+    returnFields := []string{"name", "comment", "disable", "roles", "email_addresses", "superuser", "access_method"}
+    adminGroupName := "example-group"
+    getAdminGroupAPI := admingroup.NewGet(adminGroupName, returnFields)
+
+// Perform the request...
+    err := client.Do(getAdminGroupAPI)
+    if err != nil {
+        // handle errors....
+    }
+```
+
 
 
 ## Infoblox Objects
