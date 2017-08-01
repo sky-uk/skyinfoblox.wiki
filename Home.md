@@ -68,6 +68,7 @@ client := skyinfoblox.NewInfobloxClient(
 ```
 
 #### Perform a request
+
 This is an example of how to perform a request. More detailed examples may be found under Infoblox Objects below.
 
 E.g. admingroup
@@ -86,6 +87,20 @@ E.g. admingroup
     }
 ```
 
+#### Working with the response object
+
+E.g. returned response object is an interface and we need to cast it as an *admingroup.IBXAdminGroup.
+```
+    response := *adminGroupShowAPI.ResponseObject().(*admingroup.IBXAdminGroup)
+    
+    adminGroupName := response.Name
+```
+
+#### Finding the response HTTP status
+
+```
+httpStatus := getAdminGroupAPI.StatusCode()
+```
 
 
 ## Infoblox Objects
