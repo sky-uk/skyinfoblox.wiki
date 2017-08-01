@@ -16,11 +16,32 @@ $ make
 ### Shell environment variables for the CLI
 The Infoblox server credentials may either be passed as options to `skyinfoblox` on the command line or by setting environment variables.
 
+Passing credentials as options
+```
+./skyinfoblox -username example-user -password examplePassword -server https://example-infoblox.example.com ....
+```
+
+Setting credentials through environment variables
+```
+$ export IBX_USERNAME="example-user"
+$ export IBX_PASSWORD="examplePassword"
+$ export IBX_SERVER="https://example-infoblox.example.com"
+```
 
 ### CLI options
 
 
 ### CLI help
+
+General help
+```
+$ ./skyinfoblox-cli -h
+```
+
+Help for a sub-command. E.g. zone-create
+```
+$ ./skyinfoblox-cli sub-command -h
+```
 
 ## Infoblox Objects
 The following Infoblox Objects may be managed through these bindings:
@@ -31,73 +52,11 @@ The following Infoblox Objects may be managed through these bindings:
 * [Records](https://github.com/sky-uk/skyinfoblox/wiki/Records)
 * [Zone Auth](https://github.com/sky-uk/skyinfoblox/wiki/Zone-Auth)
 
-## Environment variables
-These environment variables need to be configured in order to test and use the Infoblox binding API:
-
-| Environment Variable          | Description                                                                 |
-|-------------------------------|-----------------------------------------------------------------------------|
-| INFOBLOX_SERVER               | Infoblox appliance server to connect to, including the proper http protocol |
-| INFOBLOX_USERNAME             | The user used to authenticate                                               |
-| INFOBLOX_PASSWORD             | The user passoword                                                          |
-| INFOBLOX_ALLOW_UNVERIFIED_SSL | If server certificate should not be verified (defaults to "true")           |
-| INFOBLOX_CLIENT_DEBUG         | Enable/disable debugging logs (defaults to "false")                         |
-
-
-
-## Building the cli binary
-```
-make all
-
-```
 
 ##  Run Unit tests
-```
-make test
 
 ```
-
-## Using the Command Line Interface
-The cli _skyinfoblox-cli_ can be used to interact with InfoBlox API.
-
-```
-$ ./skyinfoblox-cli
-  -debug
-    	Debug output. Default:false
-  -password string
-    	Authentication password (Env: IBX_PASSWORD)
-  -port int
-    	Infoblox API server port. Default:443 (default 443)
-  -server string
-    	Infoblox API server hostname or address (default "localhost")
-  -username string
-    	Authentication username (Env: IBX_USERNAME)
-  Commands:
-      zone-show
-      zone-show-all
-      zone-update
-      record-show
-      records-show-all
-      zone-create
-      zone-delete
-      network-show
-      network-delete
-      network-create
-      range-show
-      range-create
-      range-delete
-
+$ make test
 ```
 
-```
-./skyinfoblox-cli -server=https://serverhostnameOrIP  -username=admin -password=password records-list -a
-
-```
-
-## Development
-
-During your development, you can run the cli with following command.
-```
-go run cli/*.go -server=https://infobloxserver.com  -username=admin -password=pass records-list
-
-```
 
