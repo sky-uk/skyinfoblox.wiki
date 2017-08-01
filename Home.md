@@ -28,9 +28,6 @@ $ export IBX_PASSWORD="examplePassword"
 $ export IBX_SERVER="https://example-infoblox.example.com"
 ```
 
-### CLI options
-
-
 ### CLI help
 
 General help
@@ -42,6 +39,11 @@ Help for a sub-command. E.g. zone-create
 ```
 $ ./skyinfoblox-cli sub-command -h
 ```
+
+### CLI options
+The CLI has sub-commands for each Infoblox object type. Please see the links under `Infoblox Objects` for specific examples.
+
+
 
 ## Infoblox Objects
 The following Infoblox Objects may be managed through these bindings:
