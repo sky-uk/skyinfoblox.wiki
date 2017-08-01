@@ -1,12 +1,26 @@
 # skyinfoblox - Go library for the Infoblox appliance
+Skyinfoblox is the GoLang API wrapper for Infoblox. The wrapper uses the REST API interface provided by Infoblox. Skyinfoblox currently supports v2.3.1 of the Infoblox API. There is also command line interface which can be built by running `make` in the root of this repo.
 
-This is the GoLang API wrapper for Infoblox. This is currently used for building terraform provider for the same.
-This package is based on the Infoblox WAPI library version 2.3.1.
-Wapi library documentation can be accessed here:
+The Infoblox API documentation may be accessed by appending `/wapidoc/` to the Infoblox server URL. E.g `https://example-infoblox.example.com/wapidoc/`
 
-https://h1infoblox.devops.int.ovp.bskyb.com/wapidoc/index.html
 
 ## Using the CLI
+
+### Build the CLI
+The CLI may be built by running `make` in the root of the repo. Make will build the skyinfoblox binary.
+
+```
+$ make
+```
+
+### Shell environment variables for the CLI
+The Infoblox server credentials may either be passed as options to `skyinfoblox` on the command line or by setting environment variables.
+
+
+### CLI options
+
+
+### CLI help
 
 ## Infoblox Objects
 The following Infoblox Objects may be managed through these bindings:
