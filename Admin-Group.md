@@ -15,15 +15,52 @@ import (
 
 ### Get a list of all Admin Groups
 
+```
+    api := admingroup.NewGetAll()
+    err := client.Do(api)
+    if err != nil {
+        log.Fatal(err)
+    }
+
+    adminGroups := api.ResponseObject().(*[]admingroup.IBXAdminGroupReference)
+```
+
 ### Get an Admin Group
+
+```
+    returnFields := []string{"name", "comment".......}
+
+    api := admingroup.NewGet(reference, returnFields)
+    err := client.Do(api)
+    if err != nil {
+        log.Fatal(err)
+    }
+
+    adminGroup := *api.ResponseObject().(*admingroup.IBXAdminGroup)
+```
 
 ### Create an Admin Group
 
+```
+
+```
+
 ### Update an Admin Group
+
+```
+
+```
+
 
 ### Delete an Admin Group
 
+```
+
+```
+
+
 ## Using the CLI
+
 
 ### Get a list of all Admin Groups
 
