@@ -6,7 +6,7 @@ The Infoblox API documentation may be accessed by appending `/wapidoc/` to the I
 
 ## Using the CLI
 
-### Build the CLI
+### Building the CLI
 The CLI may be built by running `make` in the root of the repo. Make will build the skyinfoblox binary.
 
 ```
