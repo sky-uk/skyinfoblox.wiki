@@ -6,22 +6,22 @@ DHCP Range is used to manage....
 
 ### Get a list of all DHCP Ranges
 
-### Get an DHCP Range
+### Get a DHCP Range
 
-### Create an DHCP Range
+### Create a DHCP Range
 
-### Update an DHCP Range
+### Update a DHCP Range
 
-### Delete an DHCP Range
+### Delete a DHCP Range
 
 ## Using the CLI
 
 ### Get a list of all DHCP Ranges
 
-### Get an DHCP Range
+### Get a DHCP Range
 
-### Create an DHCP Range
+### Create a DHCP Range
 
-### Update an DHCP Range
+### Update a DHCP Range
 
-### Delete an DHCP Range
+### Delete a DHCP Range
