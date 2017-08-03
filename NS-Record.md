@@ -11,7 +11,7 @@ import (
 )
 ```
 
-### Get a list of all Records
+### Get a list of all NS Records
 ```
     api := nameserver.NewGetAll()
     err := client.Do(api)
@@ -22,7 +22,7 @@ import (
     nameServerRecords := api.ResponseObject().(*[]nameserver.NSRecord))
 ```
 
-### Get a Record
+### Get a NS Record
 ```
    returnFields := []string{"name", "nameserver", "view", "addresses"}
 
@@ -35,7 +35,7 @@ import (
     nameServerRecord := *api.ResponseObject().(*nameserver.NSRecord)
 ```
 
-### Create a Record
+### Create a NS Record
 ```
     newNSRecord := nameserver.NSRecord{
         ...
@@ -50,7 +50,7 @@ import (
     nameServerReference := api.ResponseObject().(*string)
 ```
 
-### Update a Record
+### Update a NS Record
 ```
     returnFields := []string{"name", "nameserver", "view", "addresses"}
     updateNSRecord := {
@@ -65,7 +65,7 @@ import (
 
     updatedNSRecord := api.ResponseObject().(*nameserver.NSRecord)
 ```
-### Delete a Record
+### Delete a NS Record
 ```
     api := nameserver.NewDelete( reference )
     err := client.Do(api)
@@ -85,7 +85,7 @@ The following option must be used when listing all NS records:
 
 
 
-### Get a Record
+### Get a NS Record
 
 ```
 $ ./skyinfoblox-cli record -ref record:ns/ZG5zLmJpbmRfbnMkLl9kZWZhdWx0LmNvbS5wYWFzMy10ZXN0aW5nLi5ub25wcmRpYnhkbnMwMS5ic2t5Yi5jb20:ns1.example.com/example.com/default -type ns
@@ -95,7 +95,7 @@ The following options must be used when showing a NS record:
 * type (Required, Default: none, type of record we want to show. In all cases `ns`)
 ```
 
-### Create a Record
+### Create a NS Record
 
 ```
 $ ./skyinfoblox-cli record-ns-create -name example.com -nameserver ns1.example.com -view default -addresses 192.168.0.1,192.168.0.2
@@ -109,7 +109,7 @@ The following options are available when creating a NS record:
 
 Note: PTR records are automatically created for addresses. The option is hard coded in the cli.
 
-### Update a Record
+### Update a NS Record
 
 ```
 ./skyinfoblox-cli record-ns-update -ref record:ns/ZG5zLmJpbmRfbnMkLl9kZWZhdWx0LmNvbS5wYWFzLXRlc3RpbmcuLm5zMS5wYWFzLXRlc3RpbmcuY29t:ns1.example.com/example.com/default -nameserver ns2.example.com -addresses 192.168.1.1,192.168.1.2
@@ -118,7 +118,7 @@ Note: PTR records are automatically created for addresses. The option is hard co
 Options as per create. The `name` option may not be updated.
 Note: PTR records are automatically created for addresses. The option is hard coded in the cli.
 
-### Delete a Record
+### Delete a NS Record
 
 ```
 ./skyinfoblox-cli record-ns-delete -ref record:ns/ZG5zLmJpbmRfbnMkLl9kZWZhdWx0LmNvbS5wYWFzLXRlc3RpbmcuLm5zMi5leGFtcGxlLmNvbQ:ns2.example.com/example.com/default
