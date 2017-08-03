@@ -75,9 +75,20 @@ import (
 ```
 ## Using the CLI
 
-### Get a list of all Records
+### Get a list of all NS Records
+The following option must be used when listing all NS records:
+
+* ns (Required, Default: none, flag used to specify that we want NS records)
+
+```
+$ ./skyinfoblox-cli records-show-all -ns
+```
 
 ### Get a Record
+
+```
+$ ./skyinfoblox-cli record -ref record:ns/ZG5zLmJpbmRfbnMkLl9kZWZhdWx0LmNvbS5wYWFzMy10ZXN0aW5nLi5ub25wcmRpYnhkbnMwMS5ic2t5Yi5jb20:ns1.example.com/example.com/default -type ns
+```
 
 ### Create a Record
 
