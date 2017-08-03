@@ -81,7 +81,7 @@ $ ./skyinfoblox-cli records-show-all -ns
 ```
 
 The following option must be used when listing all NS records:
-* ns (Required, Default: none, flag used to specify that we want NS records)
+* ns (Required, Default: none, flag used to specify the desired record type `NS`)
 
 
 
@@ -91,8 +91,8 @@ The following option must be used when listing all NS records:
 $ ./skyinfoblox-cli record -ref record:ns/ZG5zLmJpbmRfbnMkLl9kZWZhdWx0LmNvbS5wYWFzMy10ZXN0aW5nLi5ub25wcmRpYnhkbnMwMS5ic2t5Yi5jb20:ns1.example.com/example.com/default -type ns
 
 The following options must be used when showing a NS record:
-* ref (Required, Default: none, unique reference to the Infoblox NS object we want to show)
-* type (Required, Default: none, type of record we want to show. In all cases `ns`)
+* ref (Required, Default: none, unique reference to the Infoblox NS object to show)
+* type (Required, Default: none, type of record to show. In all cases `ns`)
 ```
 
 ### Create a NS Record
