@@ -36,11 +36,43 @@ import (
 ```
 
 ### Create a Record
+```
+    newNSRecord := nameserver.NSRecord{
+        ...
+    }
+
+    api := nameserver.NewCreate( newNSRecord )
+    err := client.Do(api)
+    if err != nil {
+        log.Fatal(err)
+    }
+
+    nameServerReference := api.ResponseObject().(*string)
+```
 
 ### Update a Record
+```
+    returnFields := []string{"name", "nameserver", "view", "addresses"}
+    updateNSRecord := {
+        ...
+    }
 
+    api := nameserver.NewUpdate(updateNSRecord, returnFields)
+    err := client.Do(api)
+    if err != nil {
+        log.Fatal(err)
+    }
+
+    updatedNSRecord := api.ResponseObject().(*nameserver.NSRecord)
+```
 ### Delete a Record
-
+```
+    api := nameserver.NewDelete( reference )
+    err := client.Do(api)
+    if err != nil {
+        log.Fatal(err)
+    }
+```
 ## Using the CLI
 
 ### Get a list of all Records
