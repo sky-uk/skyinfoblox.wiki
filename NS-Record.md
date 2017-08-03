@@ -107,10 +107,19 @@ The following options are available when creating a NS record:
 * view (Optional: Default: default, the name of the DNS view where the record resides)
 * addresses (Required: Default: none, a comma separated list of IP addresses the for the nameserver) 
 
+Note: PTR records are automatically created for addresses. The option is hard coded in the cli.
+
 ### Update a Record
 
 ```
-
+./skyinfoblox-cli record-ns-update -ref record:ns/ZG5zLmJpbmRfbnMkLl9kZWZhdWx0LmNvbS5wYWFzLXRlc3RpbmcuLm5zMS5wYWFzLXRlc3RpbmcuY29t:ns1.example.com/example.com/default -nameserver ns2.example.com -addresses 192.168.1.1,192.168.1.2
 ```
 
+Options as per create. The `name` option may not be updated.
+Note: PTR records are automatically created for addresses. The option is hard coded in the cli.
+
 ### Delete a Record
+
+```
+./skyinfoblox-cli record-ns-delete -ref record:ns/ZG5zLmJpbmRfbnMkLl9kZWZhdWx0LmNvbS5wYWFzLXRlc3RpbmcuLm5zMi5leGFtcGxlLmNvbQ:ns2.example.com/example.com/default
+```
