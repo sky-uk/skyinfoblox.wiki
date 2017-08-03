@@ -76,22 +76,41 @@ import (
 ## Using the CLI
 
 ### Get a list of all NS Records
-The following option must be used when listing all NS records:
-
-* ns (Required, Default: none, flag used to specify that we want NS records)
-
 ```
 $ ./skyinfoblox-cli records-show-all -ns
 ```
+
+The following option must be used when listing all NS records:
+* ns (Required, Default: none, flag used to specify that we want NS records)
+
+
 
 ### Get a Record
 
 ```
 $ ./skyinfoblox-cli record -ref record:ns/ZG5zLmJpbmRfbnMkLl9kZWZhdWx0LmNvbS5wYWFzMy10ZXN0aW5nLi5ub25wcmRpYnhkbnMwMS5ic2t5Yi5jb20:ns1.example.com/example.com/default -type ns
+
+The following options must be used when showing a NS record:
+* ref (Required, Default: none, unique reference to the Infoblox NS object we want to show)
+* type (Required, Default: none, type of record we want to show. In all cases `ns`)
 ```
 
 ### Create a Record
 
+```
+$ ./skyinfoblox-cli record-ns-create -name example.com -nameserver ns1.example.com -view default -addresses 192.168.0.1,192.168.0.2
+```
+
+The following options are available when creating a NS record:
+* name (Required: Default: none, name of the zone where the NS record should reside)
+* nameserver (Required: Default: none, the FQDN of the name server record)
+* view (Optional: Default: default, the name of the DNS view where the record resides)
+* addresses (Required: Default: none, a comma separated list of IP addresses the for the nameserver) 
+
 ### Update a Record
+
+```
+
+```
 
 ### Delete a Record
