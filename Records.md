@@ -1,28 +1,6 @@
-Records is used to manage....
+Records is used to manage A, TXT, SRV and NS DNS records. See the specific record type page for more details.
 
-
-## Using the library
-
-### Import 
-
-### Get a list of all Records
-
-### Get a Record
-
-### Create a Record
-
-### Update a Record
-
-### Delete a Record
-
-## Using the CLI
-
-### Get a list of all Records
-
-### Get a Record
-
-### Create a Record
-
-### Update a Record
-
-### Delete a Record
+* [A Record](https://github.com/sky-uk/skyinfoblox/wiki/Records/A)
+* [TXT Record](https://github.com/sky-uk/skyinfoblox/wiki/Records/TXT)
+* [SRV Record](https://github.com/sky-uk/skyinfoblox/wiki/Records/SRV)
+* [NS Record](https://github.com/sky-uk/skyinfoblox/wiki/Records/NS)
