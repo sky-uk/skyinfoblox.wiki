@@ -59,6 +59,18 @@ import (
 
 ### Create a Zone
 
+```
+  newZone := zoneforward.ZoneForward{
+  }
+  api := zoneforward.NewCreate(zone)
+  err := client.Do(api)
+  if err == nil {
+    newZoneRef = api.ResponseObject().(string)
+  }
+
+```
+
+
 ### Update a Zone
 
 ### Delete a Zone
