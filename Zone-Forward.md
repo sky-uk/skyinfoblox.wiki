@@ -102,3 +102,5 @@ These are the cli commands to handle forward zones:
 *    zoneforward-show
 *    zoneforward-show-all
 *    zoneforward-update
+
+Issuing skyinfoblox-cli <cmd> an helper message on specific command parameters is printed out.
