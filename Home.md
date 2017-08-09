@@ -111,6 +111,7 @@ The following Infoblox Objects may be managed through these bindings:
 * [Network](https://github.com/sky-uk/skyinfoblox/wiki/Network)
 * [Records](https://github.com/sky-uk/skyinfoblox/wiki/Records)
 * [Zone Auth](https://github.com/sky-uk/skyinfoblox/wiki/Zone-Auth)
+* [Zone Forward](https://github.com/sky-uk/skyinfoblox/wiki/Zone-Forward)
 
 
 ##  Run Unit tests
