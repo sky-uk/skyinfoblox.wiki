@@ -73,16 +73,32 @@ import (
 
 ### Update a Zone
 
+```
+  zoneToUpdate := zoneforward.ZoneForward{
+  }
+  returnFields := []string{"address","comment","fqdn",...}
+  api := zoneforward.NewUpdate(zoneToUpdate, returnFields)
+  err := client.Do(api)
+  if err == nil {
+    updatedZone := *api.ResponseObject().(*zoneforward.ZoneForward)
+  }
+```
+
+
 ### Delete a Zone
+
+```
+  api := zoneforward.NewDelete(zoneForwardDeleteReference)
+  err := client.Do(api)
+```
+
 
 ## Using the CLI
 
-### Get a list of all Zones
+These are the cli commands to handle forward zones:
 
-### Get a Zone
-
-### Create a Zone
-
-### Update a Zone
-
-### Delete a Zone
+*    zoneforward-create
+*    zoneforward-delete
+*    zoneforward-show
+*    zoneforward-show-all
+*    zoneforward-update
