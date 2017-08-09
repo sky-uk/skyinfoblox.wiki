@@ -26,6 +26,37 @@ import (
 
 ### Get a Zone
 
+```
+  // this is the complete list of fields
+  // you can query
+  returnFields := []string{
+	"address",
+	"comment",
+	"disable",
+	"display_domain",
+	"dns_fqdn",
+	"forward_to",
+	"forwarders_only",
+	"forwarding_servers",
+	"fqdn",
+	"locked_by",
+	"mask_prefix",
+	"parent",
+	"prefix",
+	"using_srg_associations",
+	"view",
+	"zone_format",
+}
+
+  api := zoneforward.NewGet(ref, returnFields)
+  err := client.Do(api)
+  if err != nil {
+    // handle error...
+  }
+  zone := *api.ResponseObject().(*zoneforward.ZoneForward)
+```
+
+
 ### Create a Zone
 
 ### Update a Zone
