@@ -53,7 +53,7 @@ import (
     }
 
     // Response from create is an Infoblox object reference
-    responseObject := api.ResponseObject().(*string)
+    responseObject := *api.ResponseObject().(*string)
 ```
 
 ### Update a Name Server Group
@@ -71,7 +71,7 @@ import (
         log.Fatal(err)
     }
 
-    responseObject := api.ResponseObject().(*nsgroupauth.NSGroupAuth)
+    responseObject := *api.ResponseObject().(*nsgroupauth.NSGroupAuth)
 ```
 
 
