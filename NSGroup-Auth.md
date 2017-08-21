@@ -25,7 +25,7 @@ import (
     responseObject := api.ResponseObject().(*[]nsgroupauth.NSGroupAuth)
 ```
 
-### Get an Name Server Group
+### Get a Name Server Group
 
 ```
     returnFields := []string{"comment", "external_primaries", "external_secondaries", "grid_primary", "grid_secondaries", "is_grid_default", "name", "use_external_primary"}
