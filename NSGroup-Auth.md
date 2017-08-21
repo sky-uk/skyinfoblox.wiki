@@ -22,7 +22,7 @@ import (
         log.Fatal(err)
     }
 
-    responseObject := api.ResponseObject().(*[]nsgroupauth.NSGroupAuth)
+    responseObject := *api.ResponseObject().(*[]nsgroupauth.NSGroupAuth)
 ```
 
 ### Get a Name Server Group
