@@ -5,7 +5,7 @@ NSGroup Auth is used to manage Name Server Groups for authoritative zones.
 
 ### Import 
 
-To use the Name Server Group for authoritative zones import relevant part of the package.
+Import the relevant part of the package to use Name Server Groups for authoritative zones.
 
 ```
 import (
