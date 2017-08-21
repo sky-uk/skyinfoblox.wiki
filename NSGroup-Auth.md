@@ -111,7 +111,7 @@ The following options may be used when creating a Name Server Group:
 - use-external-primary (Optional, Default: false, whether to use an external primary or not. In practice this isn't useful unless an external primary is defined which isn't currently supported by the cli).
 
 ```
-$ ./skyinfoblox-cli -debug nsgroup-auth-create -name example-group -comment 'A Name Server Group Example' 
+$ ./skyinfoblox-cli -debug nsgroup-auth-create -name example-ns-group -comment 'A Name Server Group Example' 
 ```
 
 ### Update a Name Server Group
@@ -119,7 +119,7 @@ $ ./skyinfoblox-cli -debug nsgroup-auth-create -name example-group -comment 'A N
 An update must be made against the object's reference. 
 
 ```
-$ ./skyinfoblox-cli -debug nsgroup-auth-update -comment 'A Name Server Group Example - Updated' -name example-group-updated -ref nsgroup/ZG5zLd5zXcdyb2VwJGukLXRlc3OtZ3JEdXQ:example-ns-group
+$ ./skyinfoblox-cli -debug nsgroup-auth-update -comment 'A Name Server Group Example - Updated' -name example-ns-group-updated -ref nsgroup/ZG5zLd5zXcdyb2VwJGukLXRlc3OtZ3JEdXQ:example-ns-group
 ```
 
 ### Delete a Name Server Group
@@ -127,5 +127,5 @@ $ ./skyinfoblox-cli -debug nsgroup-auth-update -comment 'A Name Server Group Exa
 A delete must be made against the object's reference.
 
 ```
-$ ./skyinfoblox-cli -debug nsgroup-auth-delete -ref nsgroup/ZG5zLm5zX2dyb3VwJGV4YW1wbGUtZ3JvdXAtdXBkYXRlZA:example-group-updated
+$ ./skyinfoblox-cli -debug nsgroup-auth-delete -ref nsgroup/ZG5zLm5zX2dyb3VwJGV4YW1wbGUtZ3JvdXAtdXBkYXRlZA:example-ns-group-updated
 ```
