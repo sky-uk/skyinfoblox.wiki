@@ -105,8 +105,10 @@ $ ./skyinfoblox-cli nsgroup-auth-show -ref nsgroup/ZG5zLd5zXcdyb2VwJGukLXRlc3OtZ
 
 The following options may be used when creating a Name Server Group:
 
-- name (Required, Default: none, name of the Name Server Group)
-- comment (Optional, Default: none, a comment to be assigned to the name server group)
+- name (Required, Default: none, name of the Name Server Group).
+- comment (Optional, Default: none, a comment to be assigned to the name server group).
+- grid-default (Optional, Default: false, whether this group should be the grid default name server group).
+- use-external-primary (Optional, Default: false, whether to use an external primary or not. In practice this isn't useful unless an external primary is defined which isn't currently supported by the cli).
 
 ```
 $ ./skyinfoblox-cli -debug nsgroup-auth-create -name example-group -comment 'A Name Server Group Example' 
