@@ -110,6 +110,7 @@ The following Infoblox Objects may be managed through these bindings:
 * [DHCP Range](https://github.com/sky-uk/skyinfoblox/wiki/DHCP-Range)
 * [Network](https://github.com/sky-uk/skyinfoblox/wiki/Network)
 * [Name Server Group Auth](https://github.com/sky-uk/skyinfoblox/wiki/NSGroup-Auth)
+* [Name Server Group Delegation](https://github.com/sky-uk/skyinfoblox/wiki/NSGroup-Delegation)
 * [Records](https://github.com/sky-uk/skyinfoblox/wiki/Records)
 * [Zone Auth](https://github.com/sky-uk/skyinfoblox/wiki/Zone-Auth)
 * [Zone Forward](https://github.com/sky-uk/skyinfoblox/wiki/Zone-Forward)
