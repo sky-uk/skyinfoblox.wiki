@@ -92,13 +92,13 @@ import (
 ### Get a list of all Name Server Groups
 
 ```
-$ 
+$ ./skyinfoblox-cli nsgroup-delegation-show-all
 ```
 
 ### Get a Name Server Group
 
 ```
-$ 
+$ ./skyinfoblox-cli nsgroup-delegation-show -ref nsgroup:delegation/ZG5zLm5zX2dyb3VwJGV4YW1wbGUtbmFtZS1zZXJ2ZXItZ3JvdXA:example-name-server-group
 ```
 
 ### Create a Name Server Group
@@ -107,17 +107,21 @@ The following options may be used when creating a Name Server Group:
 
 - name (Required, Default: none, name of the Name Server Group).
 - comment (Optional, Default: none, a comment to be assigned to the name server group).
+- delegate-to-name (Required, Default: none, the name of the name server to delegate to).
+- delegate-to-ip (Required, Default: none, the IP address of the name server to delegate to).
+
+NOTE: CLI only supports one server to delegate to.
 
 ```
-$ 
+$ ./skyinfoblox-cli nsgroup-delegation-create -name example-name-server-group -comment 'An example of a name server group for delegations' -delegate-to-name ns1.example.com -delegate-to-ip 192.168.100.3
 ```
 
 ### Update a Name Server Group
 
-An update must be made against the object's reference. 
+An update must be made against the object's reference. When specifying delegate-to-name the delegate-to-ip must also be specified and vice versa.
 
 ```
-$ 
+$ ./skyinfoblox-cli nsgroup-delegation-update -ref nsgroup:delegation/ZG5zLm5zX2dyb3VwJGV4YW1wbGUtbmFtZS1zZXJ2ZXItZ3JvdXA:example-name-server-group  -name example-name-server-group-update -comment 'An example of a name server group for delegations - updated' -delegate-to-name ns2.example.com -delegate-to-ip 192.168.101.3
 ```
 
 ### Delete a Name Server Group
@@ -125,5 +129,5 @@ $
 A delete must be made against the object's reference.
 
 ```
-$ 
+$ ./skyinfoblox-cli nsgroup-delegation-delete -ref nsgroup:delegation/ZG5zLm5zX2dyb3VwJGV4YW1wbGUtbmFtZS1zZXJ2ZXItZ3JvdXA:example-name-server-group
 ```
