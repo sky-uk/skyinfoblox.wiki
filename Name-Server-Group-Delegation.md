@@ -1,4 +1,4 @@
-NSGroup Delegation is used to manage Name Server Groups for delegated zones.
+Name Server Group Delegation is used to manage Name Server Groups for delegated zones.
 
 
 ## Using the library
