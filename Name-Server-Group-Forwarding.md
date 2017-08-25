@@ -88,13 +88,13 @@ import (
 ### Get a list of all Name Server Groups
 
 ```
-$ 
+$ ./skyinfoblox-cli nsgroup-fwd-show-all
 ```
 
 ### Get a Name Server Group
 
 ```
-$ 
+$ ./skyinfoblox-cli nsgroup-fwd-show -ref nsgroup:forwardingmember/kG5zLs5za2dyb2VwJGc4YW1wbGUtbnMtZ3JvdXAtZndk:example-ns-group-fwd
 ```
 
 ### Create a Name Server Group
@@ -108,7 +108,7 @@ The following options may be used when creating a Name Server Group:
 NOTE: CLI only supports one item in each list.
 
 ```
-$ 
+$ ./skyinfoblox-cli nsgroup-fwd-create -name example-ns-group-fwd -comment 'An example of a name server group for forward zones' -fwd-server-name grid-master.example.com -forwarders-only true -use-override-fwders true -ext-fwd-to-name ns1.example.com -ext-fwd-to-ip 192.168.0.4
 ```
 
 ### Update a Name Server Group
@@ -116,7 +116,7 @@ $
 An update must be made against the object's reference. 
 
 ```
-$ 
+$  ./skyinfoblox-cli nsgroup-fwd-update -name example-ns-group-fwd-updated -comment 'An example of a name server group for forward zones -updated' -fwd-server-name grid-master.example.com -forwarders-only true -use-override-fwders true -ext-fwd-to-name ns2.example.com -ext-fwd-to-ip 192.168.10.4 -ref nsgroup:forwardingmember/kG5zLs5za2dyb2VwJGc4YW1wbGUtbnMtZ3JvdXAtZndk:example-ns-group-fwd
 ```
 
 ### Delete a Name Server Group
@@ -124,5 +124,5 @@ $
 A delete must be made against the object's reference.
 
 ```
-$ 
+$ ./skyinfoblox-cli nsgroup-fwd-delete -ref nsgroup:forwardingmember/kG5zLs5za2dyb2VwJGc4YW1wbGUtbnMtZ3JvdXAtZndk:example-ns-group-fwd-updated
 ```
