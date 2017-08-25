@@ -1,4 +1,4 @@
-NSGroup Auth is used to manage Name Server Groups for authoritative zones.
+Name Server Group for authoritative zones is used to manage name server groups for authoritative zones.
 
 
 ## Using the library
