@@ -103,9 +103,14 @@ The following options may be used when creating a Name Server Group:
 
 - name (Required, Default: none, name of the Name Server Group).
 - comment (Optional, Default: none, a comment to be assigned to the name server group).
+- fwd-server-name (Required, Default: none, the FQDN of the grid member).
+- use-override-fwders (Optional, Default: false, whether queries should be forwarder to an external name server. When setting this option to `true` ensure the `ext-fwd-to-name` and `ext-fwd-to-ip` options are also specified).
+- ext-fwd-to-name (Required if use-override-fwders is true, Default: none, the name of the external name server where the queries will be forwarded to).
+- ext-fwd-to-ip (Required if setting ext-fwd-to-name, Default: none, the IP address of the external name server specified in ext-fwd-to-name).
+- forwarders-only (Optional, Default: false, Determines if the appliance sends queries to forwarders only, and not to other internal or Internet root servers).
 
 
-NOTE: CLI only supports one item in each list.
+NOTE: the cli only supports one item in the list of external name servers and one item in the list of fwd-server-name.
 
 ```
 $ ./skyinfoblox-cli nsgroup-fwd-create -name example-ns-group-fwd -comment 'An example of a name server group for forward zones' -fwd-server-name grid-master.example.com -forwarders-only true -use-override-fwders true -ext-fwd-to-name ns1.example.com -ext-fwd-to-ip 192.168.0.4
