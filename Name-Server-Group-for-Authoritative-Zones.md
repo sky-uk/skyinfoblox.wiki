@@ -116,8 +116,7 @@ $ ./skyinfoblox-cli -debug nsgroup-auth-create -name example-ns-group -comment '
 
 ### Update a Name Server Group
 
-An update must be made against the object's reference. 
-
+An update must be made against the object's reference. It is only necessary to specify the desired options. 
 ```
 $ ./skyinfoblox-cli -debug nsgroup-auth-update -comment 'A Name Server Group Example - Updated' -name example-ns-group-updated -ref nsgroup/ZG5zLd5zXcdyb2VwJGukLXRlc3OtZ3JEdXQ:example-ns-group
 ```
