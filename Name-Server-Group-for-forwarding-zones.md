@@ -1,4 +1,4 @@
-Name Server Group for forwarding is used to manage Name Server Groups for forwarding zones.
+Name Server Group for forwarding is used to manage Name Server Groups for forwarding zones in Infoblox.
 
 
 ## Using the library
