@@ -112,6 +112,7 @@ The following Infoblox Objects may be managed through these bindings:
 * [Name Server Group Auth](https://github.com/sky-uk/skyinfoblox/wiki/NSGroup-Auth)
 * [Name Server Group Delegation](https://github.com/sky-uk/skyinfoblox/wiki/NSGroup-Delegation)
 * [Name Server Group Forwarding](https://github.com/sky-uk/skyinfoblox/wiki/NSGroup-Forwarding)
+* [Name Server Group Stub](https://github.com/sky-uk/skyinfoblox/wiki/NSGroup-Stub)
 * [Records](https://github.com/sky-uk/skyinfoblox/wiki/Records)
 * [Zone Auth](https://github.com/sky-uk/skyinfoblox/wiki/Zone-Auth)
 * [Zone Forward](https://github.com/sky-uk/skyinfoblox/wiki/Zone-Forward)
