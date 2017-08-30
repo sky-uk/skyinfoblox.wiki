@@ -1,4 +1,4 @@
-Name Server Group for stub zones is used to manage Name Server Groups for stub zones.
+Name Server Group for stub zones is used to manage Name Server Groups for stub zones in Infoblox.
 
 
 ## Using the library
