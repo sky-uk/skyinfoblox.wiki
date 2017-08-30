@@ -118,7 +118,7 @@ $ ./skyinfoblox-cli nsgroup-fwd-create -name example-ns-group-fwd -comment 'An e
 
 ### Update a Name Server Group
 
-An update must be made against the object's reference. 
+An update must be made against the object's reference. It is only necessary to specify the desired options. 
 
 ```
 $  ./skyinfoblox-cli nsgroup-fwd-update -name example-ns-group-fwd-updated -comment 'An example of a name server group for forward zones -updated' -fwd-server-name grid-master.example.com -forwarders-only true -use-override-fwders true -ext-fwd-to-name ns2.example.com -ext-fwd-to-ip 192.168.10.4 -ref nsgroup:forwardingmember/kG5zLs5za2dyb2VwJGc4YW1wbGUtbnMtZ3JvdXAtZndk:example-ns-group-fwd
