@@ -1,4 +1,4 @@
-Name Server Group for authoritative zones is used to manage name server groups for authoritative zones.
+Name Server Group for authoritative zones is used to manage name server groups for authoritative zones in Infoblox.
 
 
 ## Using the library
