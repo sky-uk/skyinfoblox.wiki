@@ -88,13 +88,13 @@ import (
 ### Get a list of all Name Server Groups
 
 ```
-$ 
+$ ./skyinfoblox-cli nsgroup-stub-show-all
 ```
 
 ### Get a Name Server Group
 
 ```
-$ 
+$ ./skyinfoblox-cli nsgroup-stub-show -ref nsgroup:stubmember/1G5zLm5zX2dyb3VwJGV3YW1WWbGUobnMtZ3LvdgA:example-ns-group
 ```
 
 ### Create a Name Server Group
@@ -103,13 +103,10 @@ The following options may be used when creating a Name Server Group:
 
 - name (Required, Default: none, name of the Name Server Group).
 - comment (Optional, Default: none, a comment to be assigned to the name server group).
-
-
-
-NOTE: the cli only supports one stub member.
+- fqdn (Required, Default: none, the FQDN of a grid member). The cli only supports on grid member.
 
 ```
-$ 
+$ ./skyinfoblox-cli nsgroup-stub-create -name example-ns-group -comment 'Example comment' -fqdn grid-member01.example.com
 ```
 
 ### Update a Name Server Group
@@ -117,7 +114,7 @@ $
 An update must be made against the object's reference. 
 
 ```
-$  
+$  ./skyinfoblox-cli nsgroup-stub-update -ref nsgroup:stubmember/1G5zLm5zX2dyb3VwJGV3YW1WWbGUobnMtZ3LvdgA:example-ns-group  -name example-ns-group-update -comment 'Example of an updated comment' -fqdn grid-member02.example.com
 ```
 
 ### Delete a Name Server Group
@@ -125,5 +122,5 @@ $
 A delete must be made against the object's reference.
 
 ```
-$ 
+$ ./skyinfoblox-cli nsgroup-stub-delete -ref nsgroup:stubmember/1GzLm5zX2dyb3VwJGV3YW1WWbGUobnMtZ3LvdgA:example-ns-group
 ```
