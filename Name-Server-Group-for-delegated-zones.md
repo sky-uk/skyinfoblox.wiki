@@ -118,7 +118,7 @@ $ ./skyinfoblox-cli nsgroup-delegation-create -name example-name-server-group -c
 
 ### Update a Name Server Group
 
-An update must be made against the object's reference. When specifying delegate-to-name the delegate-to-ip must also be specified and vice versa.
+An update must be made against the object's reference. When specifying delegate-to-name the delegate-to-ip must also be specified and vice versa. It is only necessary to specify the desired options. 
 
 ```
 $ ./skyinfoblox-cli nsgroup-delegation-update -ref nsgroup:delegation/ZG5zLm5zX2dyb3VwJGV4YW1wbGUtbmFtZS1zZXJ2ZXItZ3JvdXA:example-name-server-group  -name example-name-server-group-update -comment 'An example of a name server group for delegations - updated' -delegate-to-name ns2.example.com -delegate-to-ip 192.168.101.3
