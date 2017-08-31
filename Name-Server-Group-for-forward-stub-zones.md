@@ -106,7 +106,7 @@ The following options may be used when creating a Name Server Group:
 - ext-server-name (Required, Default: none, the FQDN of the external server).
 - ext-server-ip (Required, Default: none, the IP of the external server). 
 
-The `ext-server-name` and `ext-server-ip` should be the same remote server. The cli only supports one external server.
+The `ext-server-name` and `ext-server-ip` should refer to the same DNS server. The cli only supports one external server.
 
 ```
 $ ./skyinfoblox-cli nsgroup-fwd-stub-create -name example-ns-group -comment 'An example of a forward/stub name server group' -ext-server-name ns1.example.com -ext-server-ip 192.168.0.4
