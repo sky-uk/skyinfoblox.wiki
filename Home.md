@@ -44,7 +44,7 @@ $ ./skyinfoblox-cli sub-command -h
 The CLI has sub-commands for each Infoblox object type. Please see the links under `Infoblox Objects` for specific examples.
 
 
-### Using the library
+### Using the library (up to release 0.0.30)
 
 #### Import
 ```
@@ -117,6 +117,91 @@ The following Infoblox Objects may be managed through these bindings:
 * [Records](https://github.com/sky-uk/skyinfoblox/wiki/Records)
 * [Zone Auth](https://github.com/sky-uk/skyinfoblox/wiki/Zone-Auth)
 * [Zone Forward](https://github.com/sky-uk/skyinfoblox/wiki/Zone-Forward)
+
+
+## Using the library (from 0.1.0 onward)
+Note: starting from release 0.1.0, a new API has been provided. The new API supports CRUD operations on all object types. The old API is still present but considered deprecated. At some point in the future of the 0.1 release the old API may be deleted.
+
+## WAPI version used
+The Server WAPI version can be configured at client creation time (it defaults anyhow to v2.6.1). Support for older versions schemes is driven by the Infoblox WAPI server itself (query your server schema to find out the list of supported versions).
+
+### Importing the library
+Same as before:
+
+```
+import "github.com/sky-uk/skyinfoblox"
+```
+
+### Getting an API client object
+In order to get an API client object first set a list of connnection parameters and pass it to the Connect() function:
+
+```
+	params := Params{
+		WapiVersion: "v2.6.1", // this is anyhow the default...
+		URL:         server,
+		User:        username,
+		Password:    password,
+		IgnoreSSL:   true,
+		Debug:       true,
+	}
+
+    client := Connect(params)
+
+```
+
+### Creating an object using the API
+You can create any object you like setting object profile in a map:
+
+```
+	adminRole := make(map[string]interface{})
+	adminRole["name"] = "a role name"
+	adminRole["comment"] = "An initial comment"
+
+	refObj, err := client.Create("adminrole", adminRole)
+```
+
+Or, for a limited selection of objects we directly support, you can use our provided structs:
+
+```
+		disable := true
+		superUser := false
+
+		adminGroup := model.IBXAdminGroup{
+			AccessMethod:   []string{"API"},
+			Comment:        "API Access only",
+			Disable:        &disable,
+			EmailAddresses: []string{"test@example-test.com"},
+			Name:           "test",
+			Roles:          []string{"test-role"},
+			SuperUser:      &superUser,
+		}
+
+        refObj, err := client.Create("admingroup", adminGroup)
+
+```
+
+### Deleting an object with the API
+
+```
+    refObj, err = client.Delete(refObj)
+```
+
+The Delete() function returns the deleted object reference or an error otherwise
+
+#### Reading an object with the API
+
+```
+    obj := make(map[string]interface{})
+    err = client.Read(objRef, []string{<list of attrs you want back>}, &obj)
+```
+
+### Updating and object with the API
+
+```
+    updatedRefObj, err := client.Update(refObj, newObjectProfileAsMap)
+```
+
+
 
 
 ##  Run Unit tests
