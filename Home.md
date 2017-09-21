@@ -107,8 +107,7 @@ The Delete() function returns the deleted object reference or an error otherwise
 ### Creating and reading an object
 This function can come handy if you like to get anyhow the created
 object back instead of only its reference.
-It returns the created object as map[string]interface{}
-You can create any object you like setting object profile in a map:
+It returns the created object as `map[string]interface{}`:
 
 ```
 	adminRole := make(map[string]interface{})
