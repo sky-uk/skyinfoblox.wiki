@@ -3,9 +3,7 @@ Skyinfoblox is the GoLang API wrapper for Infoblox. The wrapper uses the REST AP
 
 The Infoblox API documentation may be accessed by appending `/wapidoc/` to the Infoblox server URL. E.g `https://example-infoblox.example.com/wapidoc/`
 
-This is the GoLang API wrapper for Infoblox. This is currently used for building terraform provider for the same appliance.
-This package is based on the Infoblox WAPI library version v2.6.1.
-Wapi library documentation can be accessed directly on Infoblox web site.
+
 
 
 ## Run Unit tests
