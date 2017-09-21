@@ -22,6 +22,7 @@ This will give you skyinfoblox-cli file which you can use to interact with InfoB
 
 ## Using the library
 Note: starting from release 0.1.0, a new API has been provided. The new API supports CRUD operations on all object types.
+Note: starting from release 0.2.0 the old API has been officially dismissed and is not any more supported.
 
 ## WAPI version used
 The Server WAPI version can be configured at client creation time (it defaults anyhow to v2.6.1). Support for older versions schemes is driven by the Infoblox WAPI server itself (query your server schema to find out the list of supported versions).
