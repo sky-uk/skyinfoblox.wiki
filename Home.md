@@ -166,63 +166,6 @@ $ ./skyinfoblox-cli sub-command -h
 The CLI has sub-commands for each Infoblox object type. Please see the links under `Infoblox Objects` for specific examples.
 
 
-### Using the library (up to release 0.0.30)
-
-#### Import
-```
-import(
-    "github.com/sky-uk/skyinfoblox"
-)
-```
-
-#### Create a client object
-```
-client := skyinfoblox.NewInfobloxClient(
-        infobloxServer, // e.g. https://example-infoblox.example.com
-        infobloxUsername,
-        infobloxPassword,
-        allowUnverifiedSSL, // ignore certificate errors (boolean)
-        debug, // enable debugging (boolean)
-    )
-
-    // create a new client
-    client := skyinfoblox.NewInfobloxClient(infobloxServer, infobloxUsername, infobloxPassword, true, true)
-```
-
-#### Perform a request
-
-This is an example of how to perform a request. More detailed examples may be found under Infoblox Objects below.
-
-E.g. admingroup
-```
-// Prepare a request...
-
-    // returnFields is specific to each object type and determines which attributes are returned from the Infoblox API.
-    returnFields := []string{"name", "comment", "disable", "roles", "email_addresses", "superuser", "access_method"}
-    adminGroupName := "example-group"
-    getAdminGroupAPI := admingroup.NewGet(adminGroupName, returnFields)
-
-// Perform the request...
-    err := client.Do(getAdminGroupAPI)
-    if err != nil {
-        // handle errors....
-    }
-```
-
-#### Working with the response object
-
-E.g. returned response object is an interface and we need to cast it as an *admingroup.IBXAdminGroup.
-```
-    response := *adminGroupShowAPI.ResponseObject().(*admingroup.IBXAdminGroup)
-    
-    adminGroupName := response.Name
-```
-
-#### Finding the response HTTP status
-
-```
-httpStatus := getAdminGroupAPI.StatusCode()
-```
 
 
 ## Infoblox Objects
